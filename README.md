@@ -43,14 +43,30 @@ The project explores six key questions:
 6. **Ride Distance:** What is the distribution of Uber ride distances?
 
 ## Visualizations
-The following visualizations were created using Matplotlib and Seaborn:
-- Count plots
-- Bar plots
-- Line plots
-- Box plots
-- Boxen plots
-- Histograms
 
+### 1. Ride Category
+[![Ride Category](images/01_ride_category.png)](images/01_ride_category.png)
+
+### 2. Ride Purpose
+[![Ride Purpose](images/02_ride_purpose.png)](images/02_ride_purpose.png)
+
+### 3. Time of Day
+[![Time of Day](images/03_time_of_day.png)](images/03_time_of_day.png)
+
+### 4. Monthly Ride Distance
+[![Monthly Analysis](images/04_monthly_distance_lineplot.png)](images/04_monthly_distance_lineplot.png)
+
+### 5. Weekly Ride Analysis
+[![Weekday Rides](images/05_weekday_rides.png)](images/05_weekday_rides.png)
+
+### 6. Ride Distance Distribution
+[![Ride Distance](images/06_ride_distance_boxenplot.png)](images/06_ride_distance_boxenplot.png)
+
+[![Distance Under 100 Miles](images/07_ride_distance_under_100_miles.png)](images/07_ride_distance_under_100_miles.png)
+
+[![Distance Under 40 Miles](images/08_ride_distance_under_40_miles_boxenplot.png)](images/08_ride_distance_under_40_miles_boxenplot.png)
+
+[![Distance Histogram](images/09_ride_distance_under_40_miles_histogram.png)](images/09_ride_distance_under_40_miles_histogram.png)
 ## Repository Structure
 
 ```text
