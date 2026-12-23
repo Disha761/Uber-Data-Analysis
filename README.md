@@ -1,76 +1,75 @@
 # Uber Data Analysis
 
 ## Project Overview
+This project performs Exploratory Data Analysis (EDA) on Uber ride booking data from 2016 using Python. The objective is to explore ride patterns based on booking categories, purposes, time of day, weekdays, months, and trip distances.
 
-This project analyzes Uber ride data using Python to identify patterns and trends in Uber bookings.
+## Dataset
+The dataset contains the following columns:
+- START_DATE
+- END_DATE
+- CATEGORY
+- START
+- STOP
+- MILES
+- PURPOSE
 
-## Objectives
-
-* Analyze Uber ride booking patterns
-* Identify the most common ride categories
-* Analyze the purposes for which Uber rides are booked
-* Analyze ride bookings based on time of day
-* Analyze monthly and weekly ride patterns
-* Understand the distance of Uber rides
+The original dataset contains 1,156 rows and 7 columns. After preprocessing and removing missing values, 413 rows remain for analysis.
 
 ## Technologies Used
-
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Jupyter Notebook
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
 ## Data Preprocessing
-
-The dataset was cleaned and prepared by:
-
-* Handling missing values
-* Converting date columns into datetime format
-* Extracting date and time information
-* Creating time-of-day categories
-* Removing remaining missing values
+The following preprocessing operations were performed:
+- Replaced missing values in the PURPOSE column with "NOT".
+- Converted START_DATE and END_DATE into datetime format.
+- Extracted date and hour information into separate columns.
+- Categorized ride times into morning, afternoon, evening, and night.
+- Removed rows containing missing values.
 
 ## Exploratory Data Analysis
 
-The project explores:
+The project explores six key questions:
 
-1. Uber rides by category
-2. Uber rides by purpose
-3. Uber rides by time of day
-4. Monthly Uber ride patterns
-5. Weekly Uber ride patterns
-6. Distribution of ride distances
+1. **Ride Categories:** In which category are the most Uber rides booked?
+2. **Ride Purposes:** For what purposes do people book Uber rides?
+3. **Time of Day:** During which time period are rides booked most frequently?
+4. **Monthly Analysis:** How does the maximum ride distance vary across months?
+5. **Weekly Analysis:** On which days of the week are rides booked most frequently?
+6. **Ride Distance:** What is the distribution of Uber ride distances?
 
 ## Visualizations
-
-Seaborn and Matplotlib were used to create different visualizations, including:
-
-* Count plots
-* Bar plots
-* Line plots
-* Box plots
-* Boxen plots
-* Distribution plots
+The following visualizations were created using Matplotlib and Seaborn:
+- Count plots
+- Bar plots
+- Line plots
+- Box plots
+- Boxen plots
+- Histograms
 
 ## Repository Structure
 
 ```text
 Uber-Data-Analysis/
 │
+├── UberDataset (1).csv
 ├── Uber_Data_Analysis.ipynb
 └── README.md
 ```
 
 ## How to Run
 
-1. Download or clone this repository.
-2. Open `Uber_Data_Analysis.ipynb` in Jupyter Notebook or JupyterLab.
-3. Install the required Python libraries.
+1. Clone or download this repository.
+2. Install the required libraries:
+
+   `pip install pandas numpy matplotlib seaborn jupyter`
+
+3. Open `Uber_Data_Analysis.ipynb` in Jupyter Notebook or JupyterLab.
 4. Run the notebook cells.
 
 ## Author
-
 **Disha Joshi**
-
