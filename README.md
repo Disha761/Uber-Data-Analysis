@@ -72,11 +72,21 @@ The project explores six key questions:
 ```text
 Uber-Data-Analysis/
 │
+├── images/
+│   ├── 01_ride_category.png
+│   ├── 02_ride_purpose.png
+│   ├── 03_time_of_day.png
+│   ├── 04_monthly_distance_lineplot.png
+│   ├── 05_weekday_rides.png
+│   ├── 06_ride_distance_boxenplot.png
+│   ├── 07_ride_distance_under_100_miles.png
+│   ├── 08_ride_distance_under_40_miles_boxenplot.png
+│   └── 09_ride_distance_under_40_miles_histogram.png
+│
 ├── UberDataset (1).csv
 ├── Uber_Data_Analysis.ipynb
 └── README.md
 ```
-
 ## How to Run
 
 1. Clone or download this repository.
